@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#12100f">
+<title>Krivo — Nas mãos de quem faz</title>
+<meta name="description" content="Prévia de site: acompanhe uma peça de couro nascer à mão no ateliê da Krivo, em Salto, São Paulo.">
+<meta property="og:type" content="website"><meta property="og:title" content="Krivo — Nas mãos de quem faz"><meta property="og:description" content="Escolha a pele, corte, grave e monte a sua peça."><meta property="og:url" content="https://alvozero-ai.github.io/krivo/"><meta property="og:image" content="https://alvozero-ai.github.io/krivo/img/capa.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="icon" href="img/logo-s.png"><link rel="preload" href="fonts/jost.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=8"><link rel="stylesheet" href="grife.css?v=8"></head><body class="travado">
+
+<div id="porta" role="dialog" aria-label="Entrada">
+  <div class="p-med"><i class="med base"></i><i class="med cheio" id="pMed"></i></div>
+  <p id="pTxt" aria-live="polite">Preparando o couro</p>
+  <div class="p-bot" id="pBot"><button class="bt cheia" id="comSom">Entrar com som</button><button class="bt" id="semSom">Entrar sem som</button></div>
+</div>
+
+<div id="fundo" aria-hidden="true"></div><canvas id="gl" aria-hidden="true"></canvas><div id="veu" aria-hidden="true"></div>
+
+<main>
+<section class="cena c1" id="entrada" data-n="Entrada" data-gl="1"><div class="fixa">
+  <div class="t-baixo"><h1><span class="so-leitor">Krivo. </span>Nas mãos de quem faz</h1>
+  <p class="dica"><span id="dica1">Passe o mouse no couro</span> e role para começar</p></div>
+</div></section>
+
+<section class="cena c2" id="pele" data-n="A pele" data-gl="1"><div class="fixa">
+  <div class="t-topo"><h2>Tudo começa pela pele</h2><p>Escolha a sua. Ela segue com você até o fim.</p></div>
+  <div class="t-baixo pele-b"><div><strong class="gig2" id="mNome">Avestruz</strong><p id="mTxt"></p></div>
+  <div class="esc"><div class="seg" id="segMat" role="group" aria-label="Tipo de couro"></div><div class="cores" id="corPele" role="group" aria-label="Cor do couro"></div></div></div>
+</div></section>
+
+<section class="cena c3" id="corte" data-n="O corte" data-gl="1"><div class="fixa">
+  <div class="t-topo" id="corteA"><h2>Um corte só</h2><p>Arraste a faca até o outro lado.</p></div>
+  <button id="faca" aria-label="Faca: arraste para a direita ou aperte Enter para cortar"><svg viewBox="0 0 60 150" aria-hidden="true"><defs><linearGradient id="aco" x1="0" x2="1"><stop offset="0" stop-color="#f7f7f5"/><stop offset=".45" stop-color="#8f9294"/><stop offset=".55" stop-color="#dfe1e1"/><stop offset="1" stop-color="#6d7072"/></linearGradient><linearGradient id="cabo" x1="0" x2="1"><stop offset="0" stop-color="#0d0b0a"/><stop offset=".38" stop-color="#4a423d"/><stop offset="1" stop-color="#080706"/></linearGradient></defs><path d="M22 66h16l4 58-22 22z" fill="url(#aco)"/><path d="M20 146l22-22-1-9-19 20z" fill="#fff" opacity=".75"/><rect x="19" y="56" width="22" height="13" rx="2" fill="#c9b88f"/><path d="M20 57c-5-16-4-38 3-53q7-6 14 0c7 15 8 37 3 53z" fill="url(#cabo)"/></svg></button>
+  <div class="t-baixo revela" id="corteB"><h2>Depois do primeiro corte, não tem volta</h2><p>Kairos monta uma peça em avestruz no ateliê, em Salto.</p></div>
+</div></section>
+
+<section class="solida" id="costura" data-n="A costura"><svg id="linha" aria-hidden="true"><defs><mask id="mk" maskUnits="userSpaceOnUse"><path id="lM" fill="none" stroke="#fff" stroke-width="14"/></mask></defs><path id="lG" fill="none"/><path id="lF" fill="none" mask="url(#mk)"/><g id="agulha"><path d="M0 46C-3 30-3.500 4-1.500-26Q0-34 1.500-26C3.500 4 3 30 0 46z" fill="#e9e6df"/><ellipse cy="-20" rx="1" ry="5" fill="#12100f"/></g></svg>
+  <h2 class="cap-t">Uma linha entre pai e filho</h2>
+  <article class="ato"><div><h3>O ofício veio de longe</h3><p>Mai Xuan Canh chegou do Vietnã como refugiado. No Brasil, trabalhou com couro e ensinou o filho.</p></div><figure><img loading="lazy" src="img/h-peles.webp" alt="Peles de jacaré penduradas no ateliê"></figure></article>
+  <article class="ato"><div><h3>Aos 13, a madrugada do Brás</h3><p>Kairos ajudava o pai com bolsas, cintos e jaquetas vendidos na feirinha da madrugada, em São Paulo.</p></div><figure><img loading="lazy" src="img/h-martelo.webp" alt="Mãos martelando couro sobre a bancada"></figure></article>
+  <article class="ato"><div><h3>2018, nasce a Krivo</h3><p>Em Salto, o filho grava no couro um símbolo próprio. É o mesmo que você tocou na entrada.</p></div><figure><img loading="lazy" src="img/h-costura.webp" alt="Kairos costurando à mão"></figure></article>
+  <article class="ato"><div><h3>2021, Puro Osso</h3><p>Uma mão de esqueleto em relevo, metal dourado e couro preto. A linha mais autoral da casa.</p></div><figure><img loading="lazy" src="img/p16.webp" alt="Bolsa Puro Osso com mão de esqueleto em relevo"></figure></article>
+  <article class="ato"><div><h3>Hoje, do zero</h3><p>Avestruz, jacaré, pirarucu. Bolsas feitas do zero, da escolha da pele ao último ponto.</p></div><figure><img loading="lazy" src="img/p01.webp" alt="Bolsa em avestruz caramelo nas mãos do artesão"></figure></article>
+</section>
+
+<section class="cena c5" id="martelo" data-n="A martelada" data-gl="1"><div class="fixa" id="alvo">
+  <div class="t-topo"><h2 id="marT">Agora, a assinatura</h2><p id="marP">Toque três vezes para gravar.</p></div>
+  <button id="carimbo" aria-label="Bater o carimbo"><i class="med"></i></button><canvas id="po" aria-hidden="true"></canvas>
+  <div class="t-baixo mar-b"><div class="golpes" id="golpes" aria-hidden="true"><i></i><i></i><i></i></div><button class="bt" id="denovo" hidden>Gravar de novo</button></div>
+</div></section>
+
+<section class="cena c6 solida" id="galeria" data-n="A galeria"><div class="fixa"><canvas id="cor" aria-label="Corredor com as peças"></canvas>
+  <div class="t-topo gal-t"><h2>A galeria</h2><p id="galD">Role para andar. Toque numa peça.</p></div>
+  <div class="gal-b"><button class="set" id="gAnt" aria-label="Peça anterior">←</button><button class="gal-n" id="gNome"></button><button class="set" id="gProx" aria-label="Próxima peça">→</button></div>
+</div></section>
+
+<section class="solida clara" id="renascer" data-n="Renascer"><div class="ren">
+  <div class="ren-t"><h2>A mesma bolsa. Outra vida.</h2><p>Peça parada no armário vira peça nova. Arraste para ver.</p>
+  <div class="seg" id="segRen" role="group" aria-label="Transformação"></div><p id="renTxt"></p>
+  <a class="bt cheia" id="waRen" target="_blank" rel="noopener">Transformar uma bolsa minha</a>
+  <small>A Krivo não tem vínculo com as marcas originais das bolsas transformadas.</small></div>
+  <div class="ad" id="ad"><img id="adB" src="img/r1b.webp" alt="Depois: mochila"><div class="ad-a" id="adA"><img id="adI" src="img/r1a.webp" alt="Antes: mala"></div><i class="ad-l" id="adL"><b class="med"></b></i><span class="tg e">Antes</span><span class="tg d">Depois</span><input type="range" id="adR" min="0" max="100" value="58" aria-label="Comparar antes e depois"></div>
+</div></section>
+
+<section class="solida" id="sua" data-n="Sua peça"><div class="sua">
+  <div class="palco" id="palco"><canvas id="bolsa" width="1200" height="1200" role="img" aria-label="Desenho da sua peça"></canvas><p>Desenho ilustrativo. A peça real é criada com o Kairos.</p></div>
+  <div class="ops"><h2>Sua peça</h2>
+   <fieldset><legend>Peça</legend><div class="seg" id="oPeca"></div></fieldset>
+   <fieldset><legend>Couro</legend><div class="seg" id="oMat"></div></fieldset>
+   <fieldset><legend>Cor <span id="oCorN"></span></legend><div class="cores" id="oCor"></div></fieldset>
+   <fieldset><legend>Metal</legend><div class="seg" id="oMet"></div></fieldset>
+   <fieldset><legend><label for="oIni">Iniciais (até 3)</label></legend><input id="oIni" maxlength="3" autocomplete="off" placeholder="Ex.: MJ"></fieldset>
+   <div class="res"><p id="resumo" aria-live="polite"></p><a class="bt cheia" id="waSua" target="_blank" rel="noopener">Pedir orçamento pelo WhatsApp</a><button class="bt" id="baixar">Salvar o desenho</button></div>
+  </div></div></section>
+
+<footer class="solida"><img src="img/arco.webp" loading="lazy" alt="Homem caminha com uma bolsa sob um arco de pedra"><div class="fim"><p class="gig2">Peças que atravessam o tempo</p>
+  <p>Rua São Felipe, 129, Jardim Alvorada, Salto, SP</p><p><a href="https://www.instagram.com/krivohandmade/" target="_blank" rel="noopener">Instagram @krivohandmade</a><br><a href="https://gq.globo.com/um-so-planeta/noticia/2023/07/krivo-personalizando-bolsas-luxo.ghtml" target="_blank" rel="noopener">Matéria na GQ Brasil</a></p>
+  <small>Prévia criada pela Alvo Zero para apresentação. Não é o site oficial da Krivo. Fotos: Instagram da marca; foto do arco: Daniel Rocha.</small></div></footer>
+</main>
+
+<nav id="topo" aria-label="Navegação"><button id="abre" aria-expanded="false" aria-controls="menu">Menu</button><button id="marca" aria-label="Krivo, voltar ao início">KRIVO</button><a id="waPil" target="_blank" rel="noopener">Encomendar</a></nav>
+<div id="pe"><span id="faixa">Prévia</span><span id="onde" aria-hidden="true">Entrada</span><button id="som" aria-pressed="false">Som desligado</button></div>
+<div id="menu" hidden><ol id="lista"></ol></div>
+<dialog id="luz"><button id="lX" aria-label="Fechar">Fechar</button><img id="lI" alt=""><div><h3 id="lT"></h3><p id="lP"></p><a class="bt cheia" id="lW" target="_blank" rel="noopener">Encomendar nesse estilo</a><p class="lz"><button class="set" id="lA" aria-label="Anterior">←</button><button class="set" id="lN" aria-label="Próxima">→</button></p></div></dialog>
+<noscript>Ative o JavaScript para ver a experiência. Instagram: @krivohandmade</noscript>
+<script type="module" src="app.js?v=8"></script></body></html>
